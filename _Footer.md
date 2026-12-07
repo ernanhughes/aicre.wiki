@@ -1,0 +1,1 @@
+_Built from `docs/help/` in the [main repository](https://github.com/ernanhughes/aicre). Do not edit Wiki pages directly; edit the canonical source and re-run `scripts/sync-wiki.ps1`. Screenshots are served from the main repository. Held-out evaluation stays blocked and external verdicts stay unreported until their review gates clear — the Wiki never reports unmeasured accuracy._
